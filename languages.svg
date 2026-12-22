@@ -134,61 +134,61 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #7e7eff; 
-  width: 57.447%;
+  width: 57.302%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 11.169%;
+  width: 11.397%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 5.865%;
+  width: 5.847%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 5.621%;
+  width: 5.604%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 4.847%;
+  width: 4.834%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 4.054%;
+  width: 4.044%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
-  width: 2.893%;
+  width: 2.894%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 2.832%;
+  width: 2.823%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 2.043%;
+  width: 2.036%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
-  width: 0.469%;
+  width: 0.468%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
-  width: 0.448%;
+  width: 0.447%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.414%;
+  width: 0.412%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.393%;
+  width: 0.392%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 0.351%;
+  width: 0.350%;
 " class="progress-item"></span><span style="
   background-color: #6866fb; 
-  width: 0.163%;
+  width: 0.162%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
-  width: 0.161%;
+  width: 0.160%;
 " class="progress-item"></span><span style="
   background-color: #0298c3; 
   width: 0.107%;
 " class="progress-item"></span><span style="
   background-color: #701516; 
-  width: 0.093%;
+  width: 0.092%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.085%;
+  width: 0.084%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
   width: 0.075%;
@@ -197,7 +197,7 @@ div.ellipsis {
   width: 0.050%;
 " class="progress-item"></span><span style="
   background-color: #4B6C4B; 
-  width: 0.040%;
+  width: 0.039%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
   width: 0.036%;
@@ -419,7 +419,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Nix</span>
-  <span class="percent">57.45%</span>
+  <span class="percent">57.30%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -435,7 +435,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">11.17%</span>
+  <span class="percent">11.40%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -451,7 +451,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">5.86%</span>
+  <span class="percent">5.85%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -467,7 +467,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">5.62%</span>
+  <span class="percent">5.60%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -483,7 +483,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">4.85%</span>
+  <span class="percent">4.83%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -499,7 +499,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Shell</span>
-  <span class="percent">4.05%</span>
+  <span class="percent">4.04%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -531,7 +531,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">2.83%</span>
+  <span class="percent">2.82%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
